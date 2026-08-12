@@ -2,7 +2,7 @@
 - 👀 I’m interested in Cybersecurity and Blockchain
 - 🌱 I’m currently learning computer science
 - 💞️ I’m looking to collaborate on python projects
-- 📫 How to reach me on discord Skyz#8839
+- 📫 How to reach me on discord skyz8838
 
 <!---
 Dan-Kot/Dan-Kot is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
