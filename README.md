@@ -4,8 +4,6 @@
 - 💞️ I’m looking to collaborate on python projects
 - 📫 How to reach me on discord skyz8838
 
-[https://www.skyzsecurity.com/blog/](https://skyzsecurity.com/_posts/)
-
 
 Working on updating portfolio currently
 
